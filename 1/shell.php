@@ -1,0 +1,1 @@
+þÿà<?php echo `whoami`;?>
